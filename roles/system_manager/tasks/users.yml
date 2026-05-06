@@ -1,0 +1,8 @@
+---
+- name: Create Users
+  user:
+    name: "{{item.name}}"
+    groups: "{{item.groups}}"
+    shell: "{{item.shell}}"
+    state: present
+  loop: "{{system_users}}"

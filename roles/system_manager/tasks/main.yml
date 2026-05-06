@@ -1,0 +1,18 @@
+#SPDX-License-Identifier: MIT-0
+---
+# tasks file for system_manager
+ - name :  Manage packages
+   include_tasks: packages.yml
+   when: system_packages | length > 0
+
+ - name:  Manage users
+   include_tasks: users.yml
+   when: system_users | length > 0
+    
+ - name: Manage Repos
+   include_tasks: git.yml
+   when: git_repos | length > 0   
+
+ - name: Manager Folder
+   include_tasks: folder.yml
+   when: system_directories | length > 0

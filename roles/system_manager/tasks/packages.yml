@@ -1,0 +1,5 @@
+---
+- name: Install Package
+  package:
+    name: "{{system_packages}}"
+    state: present

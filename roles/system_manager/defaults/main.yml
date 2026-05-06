@@ -1,0 +1,7 @@
+#SPDX-License-Identifier: MIT-0
+---
+# defaults file for system_manager
+system_packages: []
+system_users: []
+git_repos: []
+system_directories: []
